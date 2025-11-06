@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Zedrick Catibog</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="profile.jpg" alt="Zedrick Catibog" class="brand-photo" />
+        <div class="brand-text">
+          <h1>Zedrick M. Catibog</h1>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link active">Contact</a>
+        <button id="theme-toggle-3" class="btn icon-btn" aria-pressed="false">🌙</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container contact-page">
+    <h2>Contact Me</h2>
+    <p>If you'd like to hire me or collaborate, send a message below.</p>
+
+    <form id="contact-form" class="contact-form" onsubmit="return handleContact(event)">
+      <label>
+        Name
+        <input type="text" name="name" required />
+      </label>
+
+      <label>
+        Email
+        <input type="email" name="email" required />
+      </label>
+
+      <label>
+        Message
+        <textarea name="message" rows="6" required></textarea>
+      </label>
+
+      <div class="form-actions">
+        <button type="submit" class="btn primary">Send Message</button>
+        <button type="reset" class="btn ghost">Reset</button>
+      </div>
+
+      <p id="contact-status" class="muted small"></p>
+    </form>
+
+    <section class="contact-details">
+      <h3>Other ways to reach me</h3>
+      <ul>
+        <li>Phone: 09304929488</li>
+        <li>Email: zedrickcatibog123@gmail.com</li>
+        <li>Facebook: <a href="https://www.facebook.com/zedrick.manalo.catibog" target="_blank" rel="noopener">zedrick.manalo.catibog</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year-3"></span> Zedrick M. Catibog</p>
+    </div>
+  </footer>
+</body>
+</html>
